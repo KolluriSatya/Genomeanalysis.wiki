@@ -4,4 +4,4 @@ Genome assembly by pacbio and illumina.
 Transcriptome analysis by top_hat and trinity
 
 FLOWCHART  
-https://user-images.githubusercontent.com/60184750/82158225-c9fc0d80-9886-11ea-9a18-a3e598be1296.jpg
+!https://user-images.githubusercontent.com/60184750/82158225-c9fc0d80-9886-11ea-9a18-a3e598be1296.jpg!
