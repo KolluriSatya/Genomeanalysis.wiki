@@ -4,5 +4,5 @@ Genome assembly by pacbio and illumina.
 Transcriptome analysis by top_hat and trinity
 
 FLOWCHART  
-C:\Users\Satya Kolluri\Desktop
+file:///C:/Users/Satya%20Kolluri/Desktop/GA_reset_image.jpg
 
