@@ -7,13 +7,18 @@ FLOWCHART
 !https://user-images.githubusercontent.com/60184750/82158225-c9fc0d80-9886-11ea-9a18-a3e598be1296.jpg!
 
 BASIC ANALYSIS
-Raw data analysis and analysing 
-Sequencing PacBio reads
-correction of Pacbio reads using Illumina
-Assembling the genome using Canu
-BWA alignment
-Assembly improvement using Pilon
-Transcriptomic assembly - Mapping of trimmed RNA reads 
-Aligning of RNA reads using Tophat
-Quality check using Quast
-Structural and functional annotation by Maker
+1. Raw data analysis and analysing 
+2. Sequencing PacBio reads
+3. correction of Pacbio reads using Illumina
+4. Assembling the genome using Canu
+5. BWA alignment
+6. Assembly improvement using Pilon
+7. Transcriptomic assembly - Mapping of trimmed RNA reads 
+8. Aligning of RNA reads using Tophat
+9. Quality check using Quast
+10. Structural and functional annotation by Maker
+11. Read count by Deseq
+
+EXTRA ANALYSIS
+1. Running web based IQTree.
+2. Interpretation of phylogeny tree.
