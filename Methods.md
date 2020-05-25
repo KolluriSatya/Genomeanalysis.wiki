@@ -14,9 +14,14 @@ NO problems
 Pilon
 NO problems
 
+Quast
+No problems 
+
 Bowtie2
 NO problem with bowtie2-build but faced lot of problem to gain bowtie_index_files
 
 Tophat
-basic problem but trying to sort it out
+Basic problem but trying to sort it out
 
+Maker 
+This software didn't work for a long time and faced lot of difficulties.
