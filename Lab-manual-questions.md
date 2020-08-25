@@ -27,4 +27,27 @@ Can you see any other letter apart from ATGC in your assembly? If so, what are t
 No I didn't see any other letters expect from ATGC.
 But the different letters describe the stranger nucleotides, ambiguous peaks of their positions. Each nucleotide represents the different components of signals.
 
+ASSEMBLY EVALUATION 
+- What do measures like N50, N90, etc. mean? How can they help you evaluate the
+quality of your assembly? Which measure is the best to summarize the quality of
+the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+N50: Is the shortest contig with together with all the longer contigs contain 50% of the assembly. The large the N50 value the higher the assembly quality. NGA50 is as same as N50 but normalized for expected genome size making it comparable between the assemblies. N90 has the same principles as N50 but instead of 90% they contain the assembly. The value has never been so large than the N50. Assembly quality assement: N50, total size and the longest contig could all work as estimates of assembly quality. Longest contig:shows the number of bases in the longest contig. completeness: completeness, refers more to how much of genome that has been sequences than what is assembled and thus does not evaluate the assembly per site.
+
+ANNOTATION - (EggNOGmapper & Maker2)
+Why is more difficult to do the functional annotation in eukaryotic genomes?
+Eukaryotic genomes are generally larger and contain the non-coding DNA. Genes are spliced and there are often numerous introns, much more than prokaryotes. There are gene duplications and pseudogenes usually in a larger scale for prokaryotes.
+
+MAPPING - (BWA  Tophat)
+What potential issues can cause mRNA reads not to map properly to genes in the
+chromosome? Do you expect this to differ between prokaryotic and eukaryotic
+projects?
+mRNA is unspliced.
+
+POST-MAPPING ANALYSIS - (SAM-tools & BOWtie2)
+What is the structure of a SAM file, and how does it relate to a BAM file?
+SAM file: Sequence alignment map.
+This file is for storing sequences aligned to a reference sequence. The BAM file is the binary version of SAM file.
+
+READ COUNTING (HTSeq)
+
 
