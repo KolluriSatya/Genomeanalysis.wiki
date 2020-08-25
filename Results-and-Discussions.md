@@ -1,4 +1,4 @@
-My results and discussion part are based on each analysis that performed.
+![search engines](file:///C:/Users/Satya%20Kolluri/Desktop/FastqC.png)My results and discussion part are based on each analysis that performed.
 
 BASIC ANALYSIS
 
