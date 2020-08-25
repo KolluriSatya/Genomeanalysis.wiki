@@ -6,3 +6,4 @@ READ QUALITY ASSESSMENT - FASTQC
 
 Read quality assessment was performed on the data provided in the project. As a guide in understanding read quality I used [1].
 PacBio
+![](file:///C:/Users/Satya%20Kolluri/Desktop/FastqC.png)
