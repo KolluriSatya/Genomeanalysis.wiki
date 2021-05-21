@@ -25,3 +25,12 @@ Basic problem but trying to sort it out
 
 Maker 
 This software didn't work for a long time and faced lot of difficulties.
+
+STAR
+This software worked smoothly and obtained the results.
+
+HTSeq
+No problems.
+
+DeSeq
+No Problems.
