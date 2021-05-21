@@ -49,5 +49,7 @@ SAM file: Sequence alignment map.
 This file is for storing sequences aligned to a reference sequence. The BAM file is the binary version of SAM file.
 
 READ COUNTING (HTSeq)
+What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
+To be carried out by the Deseq in the end is not so great as there were more than 1000 genes annotated by Maker2 on which the differentiation is based on. The performance of Deseq provided the graphs useful in expressing data, PCA-plot and Heatmap. 
 
 
