@@ -14,8 +14,5 @@ The results and the analysis.
 4.LAB MANUAL QUESTIONS
 The unanswered questions in other parts during running procedures.
 
-5.ADDITIONAL INFORMATION
-The information that is missing and the difficulties I faced during running the software or in the parts of analysis.
-
-6.REFERENCES
+5.REFERENCES
 The discussed results and the other references.
