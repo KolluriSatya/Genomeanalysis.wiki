@@ -11,7 +11,7 @@ Motivation behind the analysis and software that are provided to move forward al
 3.RESULTS AND DISCUSSION
 The results and the analysis.
 
-4.QUESTIONS
+4.LAB MANUAL QUESTIONS
 The unanswered questions in other parts during running procedures.
 
 5.ADDITIONAL INFORMATION
